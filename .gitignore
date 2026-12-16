@@ -1,0 +1,14 @@
+# Java compiled files
+*.class
+bin/
+out/
+build/
+
+# Local credentials and configuration
+.env
+*.local
+config.properties
+
+# Operating system files
+.DS_Store
+Thumbs.db
