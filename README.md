@@ -85,6 +85,9 @@ Database sequences are used to generate unique IDs for records.
 ```text
 InventoryControlSystem/
 │
+├── database/
+│   └── InventoryControlSystem_Database.sql
+│
 ├── src/
 │   ├── DBConnection.java
 │   ├── InventoryControlSystem.java
@@ -99,10 +102,18 @@ InventoryControlSystem/
 │   └── ojdbc17.jar
 │
 ├── screenshots/
+│   ├── 01-Dashboard.png
+│   ├── 02-Products.png
+│   ├── 03-Categories.png
+│   ├── 04-Suppliers.png
+│   ├── 05-Stock-Management.png
+│   ├── 06-Transactions.png
+│   └── 07-Low-Stock-Reports.png
 │
 ├── .vscode/
 │   └── settings.json
 │
+├── .gitignore
 └── README.md
 ```
 
